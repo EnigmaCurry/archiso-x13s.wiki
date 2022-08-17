@@ -25,7 +25,7 @@ Features found on all devices featuring a given SoC
 | SPI NOR          | ?                 | 
 | Primary display  | 5.19              | 
 | DCP              | ?                 | 
-| DP Alt Mode      | WIP               | 
+| DP Alt Mode      | linux-x13s        | 
 | USB2             | 5.19              | 
 | USB3             | ?                 | 
 | SMC              | ?                 | 
