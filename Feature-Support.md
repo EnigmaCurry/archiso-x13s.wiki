@@ -19,7 +19,7 @@ Features found on all devices featuring a given SoC
 | GPIO             | ?                 | 
 | USB-PD           | linux-firmware    |
 | WiFi             | linux-firmware    |
-| Power management | WIP               | 
+| Power management | linux-x13s        | 
 | NVMe             | 5.19              | 
 | SPI              | ?                 | 
 | SPI NOR          | ?                 | 
