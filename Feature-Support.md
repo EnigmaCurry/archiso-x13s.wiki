@@ -11,7 +11,7 @@ Features found on all devices featuring a given SoC
 | ARM PMU          | ?                 | 
 | cpufreq          | ?                 | 
 | cpuidle          | ?                 | 
-| System suspend   | 5.19              | 
+| System suspend   | linux-x13s        | 
 | UART             | ?                 | 
 | Watchdog         | ?                 | 
 | PCIe             | ?                 | 
