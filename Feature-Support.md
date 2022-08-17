@@ -17,7 +17,8 @@ Features found on all devices featuring a given SoC
 | PCIe             | ?                 | 
 | I<sup>2</sup>C   | ?                 | 
 | GPIO             | ?                 | 
-| USB-PD           | ?                 | 
+| USB-PD           | linux-firmware    |
+| WiFi             | linux-firmware    |
 | Power management | WIP               | 
 | NVMe             | 5.19              | 
 | SPI              | ?                 | 
