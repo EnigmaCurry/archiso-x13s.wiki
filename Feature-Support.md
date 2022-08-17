@@ -27,7 +27,7 @@ Features found on all devices featuring a given SoC
 | DCP              | ?                 | 
 | DP Alt Mode      | linux-x13s        | 
 | USB2             | 5.19              | 
-| USB3             | ?                 | 
+| USB3             | 5.19              | 
 | SMC              | ?                 | 
 | SPMI             | ?                 | 
 | RTC              | ?                 | 
