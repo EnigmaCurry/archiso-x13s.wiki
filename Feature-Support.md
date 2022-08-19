@@ -17,9 +17,9 @@ Features found on all devices featuring a given SoC
 | PCIe             | ?                 | 
 | I<sup>2</sup>C   | ?                 | 
 | GPIO             | ?                 | 
-| USB-PD           | linux-firmware    |
-| WiFi             | linux-firmware    |
-| Power management | linux-x13s        | 
+| USB-PD           | linux-firmware     |
+| WiFi             | linux-firmware     |
+| Power management | see notes         | 
 | NVMe             | 5.19              | 
 | SPI              | ?                 | 
 | SPI NOR          | ?                 | 
@@ -36,3 +36,10 @@ Features found on all devices featuring a given SoC
 | Video Encoder    | WIP               | 
 | GPU              | WIP               | 
 | Neural Engine    | ?                 | 
+
+### Power
+To get power management and battery working fully you need the following dependencies which are available in the AUR:
+- [qrtr](https://aur.archlinux.org/packages/qrtr-git)
+- [pd-mapper](https://aur.archlinux.org/packages/pd-mapper-git)
+
+`sudo systemctl enable --now pd-mapper`
