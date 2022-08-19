@@ -32,6 +32,7 @@ Features found on all devices featuring a given SoC
 | SPMI             | ?                 | 
 | RTC              | ?                 | 
 | SEP              | ?                 | 
+| Bluetooth        | WIP               |
 | Video Decoder    | WIP               | 
 | Video Encoder    | WIP               | 
 | GPU              | WIP               | 
