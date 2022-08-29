@@ -24,7 +24,7 @@ Features found on all devices featuring a given SoC
 | NVMe             | 5.19              | 
 | SPI              | ?                 | 
 | SPI NOR          | ?                 | 
-| Primary display  | 5.19              |
+| Primary display  | linux-x13s        |
 | Touchscreen      | not yet supported |
 | DCP              | ?                 | 
 | DP Alt Mode      | linux-x13s        | 
