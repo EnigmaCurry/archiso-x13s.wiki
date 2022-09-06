@@ -34,7 +34,7 @@ Features found on all devices featuring a given SoC
 | SPMI             | ?                 | 
 | RTC              | ?                 | 
 | SEP              | ?                 | 
-| Bluetooth        | WIP               |
+| Bluetooth        | see notes         |
 | Video Decoder    | WIP               | 
 | Video Encoder    | WIP               | 
 | GPU              | WIP               | 
@@ -46,3 +46,7 @@ To get power management and battery working fully you need the following depende
 - [pd-mapper](https://aur.archlinux.org/packages/pd-mapper-git)
 
 `sudo systemctl enable --now pd-mapper`
+
+### Bluetooth
+There is no support yet for the built-in BT module, but you can get a [BT dongle](https://www.amazon.com/dp/B009ZIILLI) and install the firmware from the AUR:
+- [bcm20702a1-firmware](https://aur.archlinux.org/packages/bcm20702a1-firmware)
