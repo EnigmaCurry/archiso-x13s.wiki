@@ -27,7 +27,7 @@ Features found on all devices featuring a given SoC
 | Primary display  | linux-x13s        |
 | Touchscreen      | not yet supported |
 | DCP              | ?                 | 
-| DP Alt Mode      | linux-x13s        | 
+| DP Alt Mode      | see notes         | 
 | USB2             | 5.19              | 
 | USB3             | 5.19              | 
 | SMC              | ?                 | 
@@ -50,3 +50,10 @@ To get power management and battery working fully you need the following depende
 ### Bluetooth
 There is no support yet for the built-in BT module, but you can get a [BT dongle](https://www.amazon.com/dp/B009ZIILLI) and install the firmware from the AUR:
 - [bcm20702a1-firmware](https://aur.archlinux.org/packages/bcm20702a1-firmware)
+
+### DP Alt Mode
+Should mostly Just Work with linux-x13s kernel, but if you use GNOME:
+- https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/2577/diffs?commit_id=642791673c345bd1432f97d6b7c5e4632e01f2fd
+wayland users, keep in mind:
+- https://gitlab.gnome.org/GNOME/mutter/-/issues/2398 
+(untested is Robert's thought, to blacklist msm from atomic)
