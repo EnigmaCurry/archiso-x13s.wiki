@@ -51,7 +51,7 @@ To get power management and battery working fully you need the following depende
 There is no support yet for the built-in BT module, but you can get a [BT dongle](https://www.amazon.com/dp/B009ZIILLI) and install the firmware from the AUR:
 - [bcm20702a1-firmware](https://aur.archlinux.org/packages/bcm20702a1-firmware)
 
-(other dongles will likely require different firmware)
+(Other dongles will likely require different firmware)
 
 ### DP Alt Mode
 Should mostly Just Work with linux-x13s kernel, but if you use GNOME:
