@@ -40,6 +40,9 @@ Features found on all devices featuring a given SoC
 | GPU              | WIP               | 
 | Neural Engine    | ?                 | 
 
+###Audio
+Not yet working. We only have the machine driver, we do not have the dts bits.
+
 ### Power
 To get power management and battery working fully you need the following dependencies which are available in the AUR:
 - [qrtr](https://aur.archlinux.org/packages/qrtr-git)
