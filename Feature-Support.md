@@ -40,7 +40,7 @@ Features found on all devices featuring a given SoC
 | GPU              | WIP               | 
 | Neural Engine    | ?                 | 
 
-###Audio
+### Audio
 Not yet working. We only have the machine driver, we do not have the dts bits.
 
 ### Power
