@@ -9,8 +9,8 @@ Features found on all devices featuring a given SoC
 | AICv2            | N/A               |
 | DART             | ?                 | 
 | ARM PMU          | ?                 | 
-| cpufreq          | ?                 | 
-| cpuidle          | ?                 | 
+| cpufreq          | linux-x13s        | 
+| cpuidle          | linux-x13s        | 
 | System suspend   | linux-x13s        | 
 | UART             | ?                 | 
 | Watchdog         | ?                 | 
