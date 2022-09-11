@@ -11,4 +11,4 @@ Copyright (c) 2000 - 2022 Intel Corporation
 Writing [DSDT] to binary file: dsdt.dat 0x3F674 (259700) bytes
 ```
 
-output file attached: https://ironrobin.net/linux-x13s/alpha/dsdt.dat
+output file download: https://ironrobin.net/linux-x13s/alpha/dsdt.dat
