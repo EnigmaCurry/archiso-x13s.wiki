@@ -67,4 +67,5 @@ Wayland users, keep in mind:
 
 ### Touch screen
 There is some probe defer issue to get touch screen bound to i2c_hid_of driver. To workaround:
+
 `echo 1-0010 | sudo tee /sys/bus/i2c/drivers/i2c_hid_of/bind`
