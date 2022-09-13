@@ -25,7 +25,7 @@ Features found on all devices featuring a given SoC
 | SPI              | ?                 | 
 | SPI NOR          | ?                 | 
 | Primary display  | linux-x13s        |
-| Touchscreen      | not yet supported |
+| Touchscreen      | see notes         |
 | DCP              | ?                 | 
 | DP Alt Mode      | see notes         | 
 | USB2             | 5.19              | 
