@@ -60,8 +60,6 @@ There is no support yet for the built-in BT module, but you can get a [BT dongle
 Should mostly Just Work with linux-x13s kernel, but if you use GNOME with wayland, there is an open bug:
 - https://gitlab.gnome.org/GNOME/mutter/-/issues/2398
 
-(Untested is Robert's idea to blacklist msm from atomic)
-
 ### Touch screen
 There is some probe defer issue to get touch screen bound to i2c_hid_of driver. To workaround:
 
