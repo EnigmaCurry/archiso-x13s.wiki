@@ -57,10 +57,7 @@ There is no support yet for the built-in BT module, but you can get a [BT dongle
 (Other dongles will likely require different firmware)
 
 ### DP Alt Mode
-Should mostly Just Work with linux-x13s kernel, but if you use GNOME:
-- https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/2577/diffs?commit_id=642791673c345bd1432f97d6b7c5e4632e01f2fd
-
-Wayland users, keep in mind:
+Should mostly Just Work with linux-x13s kernel, but if you use GNOME with wayland, there is an open bug:
 - https://gitlab.gnome.org/GNOME/mutter/-/issues/2398
 
 (Untested is Robert's idea to blacklist msm from atomic)
