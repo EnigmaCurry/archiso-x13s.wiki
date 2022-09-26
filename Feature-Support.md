@@ -58,7 +58,7 @@ There is no support yet for the built-in BT module, but you can get a [BT dongle
 (Other dongles will likely require different firmware)
 
 ### DP Alt Mode
-Should mostly Just Work with linux-x13s kernel, but if you use GNOME with wayland, there is an open bug:
+Should mostly Just Work with linux-x13s kernel (you might need to flip your cable!), but if you use GNOME with wayland, there is an open bug:
 - https://gitlab.gnome.org/GNOME/mutter/-/issues/2398
 
 ### Touch screen
