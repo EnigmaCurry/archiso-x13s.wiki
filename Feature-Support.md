@@ -49,7 +49,6 @@ To get power management and battery working fully you need the following depende
 - [pd-mapper](https://aur.archlinux.org/packages/pd-mapper-git)
 
 `sudo systemctl enable --now pd-mapper`
-Note: there is an open bug with latest upower: https://gitlab.freedesktop.org/upower/upower/-/issues/208
 
 
 ### Bluetooth
