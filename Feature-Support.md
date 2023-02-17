@@ -44,6 +44,7 @@ Features found on all devices featuring a given SoC
 speaker / headphone are working as of 6.2.0-rc7-next-20230210-0-x13s+ if you have:
 - [alsa-ucm-conf-x13s](https://github.com/ironrobin/x13s-alarm/tree/trunk/alsa-ucm-conf-x13s)
 - [x13s-firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware)
+
 *mic still not working*
 
 ### Power
