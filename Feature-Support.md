@@ -19,7 +19,7 @@ Features found on all devices featuring a given SoC
 | GPIO             | ?                 | 
 | USB-PD           | linux-firmware    |
 | WiFi             | linux-firmware    |
-| 3.5mm jack       | WIP               |
+| 3.5mm jack       | see notes         |
 | Power management | see notes         | 
 | NVMe             | 5.19              | 
 | SPI              | ?                 | 
@@ -37,11 +37,14 @@ Features found on all devices featuring a given SoC
 | Bluetooth        | see notes         |
 | Video Decoder    | WIP               | 
 | Video Encoder    | WIP               | 
-| GPU              | WIP               | 
+| GPU              | see notes         | 
 | Neural Engine    | ?                 | 
 
 ### Audio
-Not yet working. We only have the machine driver, we do not have the dts bits.
+speaker / headphone are working as of 6.2.0-rc7-next-20230210-0-x13s+ if you have:
+- [alsa-ucm-conf-x13s](https://github.com/ironrobin/x13s-alarm/tree/trunk/alsa-ucm-conf-x13s)
+- [x13s-firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware)
+*mic still not working*
 
 ### Power
 To get power management and battery working fully you need the following dependencies which are available in the AUR:
@@ -50,18 +53,15 @@ To get power management and battery working fully you need the following depende
 
 `sudo systemctl enable --now pd-mapper`
 
-
 ### Bluetooth
-There is no support yet for the built-in BT module, but you can get a [BT dongle](https://www.amazon.com/dp/B009ZIILLI) and install the firmware from the AUR:
-- [bcm20702a1-firmware](https://aur.archlinux.org/packages/bcm20702a1-firmware)
-
-(Other dongles will likely require different firmware)
+working as of [kernel 6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/trunk/linux-x13s), just install [firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware)
 
 ### DP Alt Mode
 Should mostly Just Work with linux-x13s kernel (you might need to flip your cable!), but if you use GNOME with wayland, there is an open bug:
 - https://gitlab.gnome.org/GNOME/mutter/-/issues/2398
 
 ### Touch screen
-There is some probe defer issue to get touch screen bound to i2c_hid_of driver. To workaround:
+There is some probe defer issue to get touch screen bound to i2c_hid_of driver. To workaround install [x13s-touchscreen-udev](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-touchscreen-udev)
 
-`echo 1-0010 | sudo tee /sys/bus/i2c/drivers/i2c_hid_of/bind`
+### GPU
+working as of kernel [6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/trunk/linux-x13s), just install [this patched mesa](https://github.com/ironrobin/x13s-alarm/tree/trunk/mesa-a690) and [the firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware) 
