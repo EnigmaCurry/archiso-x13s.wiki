@@ -58,7 +58,7 @@ To get power management and battery working fully you need the following depende
 working as of [kernel 6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/trunk/linux-x13s), install [firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware) and set an address with btmgmt. e.g., `sudo btmgmt public-addr F4:A8:0D:30:A3:47`
 
 ### DP Alt Mode
-Should mostly Just Work with linux-x13s kernel (you might need to flip your cable!), but if you use GNOME with wayland, there is an open bug:
+Should mostly Just Work with linux-x13s kernel, but if you use GNOME with wayland, there is an open bug:
 - https://gitlab.gnome.org/GNOME/mutter/-/issues/2398
 
 ### Touch screen
