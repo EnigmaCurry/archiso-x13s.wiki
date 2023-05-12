@@ -61,7 +61,6 @@ working as of [kernel 6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/tr
 
 I made my own systemd service to set address on every reboot.
 ```
-alex@naga:system/ % cat bt-address.service
 [Unit]
 Description=Set Bluetooth Address
 After=bluetooth.target
