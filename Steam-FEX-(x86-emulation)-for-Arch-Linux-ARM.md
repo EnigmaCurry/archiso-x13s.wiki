@@ -1,0 +1,1 @@
+Go here and follow directions for Creating a chroot (Method A): https://wiki.archlinux.org/title/Install_Arch_Linux_from_existing_Linux
