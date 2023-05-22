@@ -36,7 +36,8 @@ Features found on all devices featuring a given SoC
 | SEP              | ?                 | 
 | Bluetooth        | see notes         |
 | Video Decoder    | 6.3               | 
-| Video Encoder    | WIP               | 
+| Video Encoder    | WIP               |
+| VA-API           | WIP               | 
 | GPU              | see notes         | 
 | Neural Engine    | ?                 | 
 
