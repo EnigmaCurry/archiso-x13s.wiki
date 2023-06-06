@@ -51,7 +51,8 @@ pacman-key --lsign-key 6ED02751500A833A
     4. `pacman-key --populate archlinuxarm`
     5. `pacman -Rs linux-aarch64`
     6. Repeat steps in step 8 to trust my gpg key
-    7. `pacman -Syu base linux-x13s x13s-firmware vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
+    7. `pacman -Syu`
+    8. `pacman -Syu base linux-x13s x13s-firmware vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
 
 
     
