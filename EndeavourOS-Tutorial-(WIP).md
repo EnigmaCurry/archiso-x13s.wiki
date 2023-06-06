@@ -58,6 +58,7 @@ pacman-key --lsign-key 6ED02751500A833A
     11. `ln -sf /usr/share/zoneinfo/America/Chicago /etc/localtime` This is if you’re located in America with Chicago's timezone
     12. `vim /etc/locale.gen` Select your locales
     13. `locale-gen`
+    14. `echo "LANG=en_US.UTF-8" >> /etc/locale.conf` assuming you want this locale
 
 
 
