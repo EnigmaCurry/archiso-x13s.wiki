@@ -4,6 +4,29 @@ They support ARM64, too. So let's see if we can get their installer script runni
 
 
 1. On another Linux box, download the [archiso installer](https://github.com/ironrobin/archiso-x13s/releases/tag/20230510).
-2. Flash a USB Stick with the installer `dd bs=4M if=archlinuxarm-YYYY.MM.DD-aarch64.iso of=<DEV-TARGET> conv=fsync oflag=direct status=progress`
+2. Flash a USB Stick with the installer media `dd bs=4M if=archlinuxarm-YYYY.MM.DD-aarch64.iso of=<DEV-TARGET> conv=fsync oflag=direct status=progress`
 3. Jack the USB into the X13s and boot it. Press F12 when you see the Lenovo logo appear and select your USB device to start.
-4. 
+4. At this point you should have a linux shell. `ip a` should show a wireless adapter. Reboot if it doesn't.
+5. Connect to the internet: 
+    1. `iwctl`
+    2. `station wlan0 connect <your-wifi-ssid>`
+    3. `exit`
+6. Sync datetime `timedatectl set-ntp true`
+7. in pacman.conf:
+    1. uncomment line: `#ParallelDownloads = 5` -> `ParallelDownloads = 5`
+    2. add my repo in above the other repos, e.g., `core`
+    ```
+    [ironrobin-x13s]
+    Server = https://github.com/ironrobin/x13s-alarm/releases/download/packages
+    ```
+8. Trust my gpg key:
+```
+pacman-key --recv-keys 6ED02751500A833A --keyserver pgp.mit.edu
+pacman-key --lsign-key 6ED02751500A833A
+```
+9. Sync repos `pacman -Sy`
+10. Prepare root partition on internal storage device:
+    1. `parted /dev/nvme0n1`
+    
+    
+
