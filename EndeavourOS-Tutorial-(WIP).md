@@ -50,7 +50,7 @@ pacman-key --lsign-key 6ED02751500A833A
     3. `pacman-key --init`
     4. `pacman-key --populate archlinuxarm`
     5. `pacman -Rs linux-aarch64`
-    6. `pacman -Syu base linux-x13s x13s-firmware vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel linux-x13s-headers`
+    6. `pacman -Syu base linux-x13s x13s-firmware vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
 
 
     
