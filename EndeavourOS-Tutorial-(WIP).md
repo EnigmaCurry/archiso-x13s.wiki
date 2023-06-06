@@ -27,6 +27,13 @@ pacman-key --lsign-key 6ED02751500A833A
 9. Sync repos `pacman -Sy`
 10. Prepare root partition on internal storage device:
     1. `parted /dev/nvme0n1`
+    2. here is what mine looks like before (I removed the Windows recovery partition because i have it on another USB drive): 
+    ![20230606_144137](https://github.com/ironrobin/archiso-x13s/assets/25991564/2551beec-68a8-43ac-ae46-0fb15370c3c2)
+    3. Now make the root partition, since my last partition ends at 125GB and I want to use 100% of my free space, I will make it like so:
+        1. `parted /dev/nvme0n1`
+        2. `mkpart "root partition" ext4 125GB 100%`
+
+
     
     
 
