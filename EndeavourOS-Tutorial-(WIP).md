@@ -29,7 +29,7 @@ pacman-key --lsign-key 6ED02751500A833A
     1. `parted /dev/nvme0n1`
     2. here is what mine looks like before (I removed the Windows recovery partition because i have it on another USB drive): 
     ![20230606_144137](https://github.com/ironrobin/archiso-x13s/assets/25991564/2551beec-68a8-43ac-ae46-0fb15370c3c2)
-    3. Now make the root partition, e.g., since the last partition ends at 125GB and I want to use all free space:
+    3. Now make the root partition, e.g., since the last partition ends at 125GB and I want to use 100% of the free space:
         1. `parted /dev/nvme0n1`
         2. `mkpart "root partition" ext4 125GB 100%`
 
