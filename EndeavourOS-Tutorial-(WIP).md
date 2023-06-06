@@ -33,8 +33,9 @@ pacman-key --lsign-key 6ED02751500A833A
         1. `parted /dev/nvme0n1`
         2. `mkpart "root partition" ext4 125GB 100%`
         3. `quit`
-        4. `mkfs.ext4 /dev/nvme0n1p4`
-11. Mount the root partition to `/mnt`
+        4. Create filesystem: `mkfs.ext4 /dev/nvme0n1p4`
+11. Mount the root partition e.g., `mount /dev/nvme0n1p4 /mnt`
+
 
 
 
