@@ -74,7 +74,13 @@ pacman-key --lsign-key 6ED02751500A833A
     initrd initramfs-linux.img
     options efi=noruntime pd_ignore_unused clk_ignore_unused root=PARTUUID=<your-root-partuuid>
     ```
-
+14. Now take the USB stick and reboot into your root partition. login is user: `root` password: `root`
+    1. `cd /opt`
+    2.  Connect to internet `sudo systemctl enable --now NetworkManager` and `nmtui`
+    3. `git clone [https://github.com/endeavouros-arm/install-script.git 15](https://github.com/endeavouros-arm/install-script.git)`
+    4. `cd install-script && chmod 777 endeavour-ARM-install-V2.X.sh`
+    5. `./endeavour-ARM-install-V2.X.sh`
+    6. Follow the instructions and configure EndeavourOS how you want it!
 
 
 
