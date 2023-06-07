@@ -65,7 +65,7 @@ pacman-key --lsign-key 6ED02751500A833A
         127.0.0.1 localhost
         ::1 localhost
         ```
-13. Install Bootloader (sd-boot) NOTE: Don't use sd boot or the config below, I think there is a sd-boot regression right now. Use GRUB.
+13. Install Bootloader (sd-boot) **NOTE: Don't use sd boot or the config below, I think there is a sd-boot regression right now. Use GRUB.**
     1. Still inside the chroot, `bootctl install`
     2. `vim /boot/loader/entries/endeavouros.conf` Here we use vim to modify the sd-boot entry
     ```
