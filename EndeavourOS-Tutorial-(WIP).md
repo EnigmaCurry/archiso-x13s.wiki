@@ -24,7 +24,7 @@ They support ARM64, too. So let's see if we can get their installer script runni
 pacman-key --recv-keys 6ED02751500A833A --keyserver pgp.mit.edu
 pacman-key --lsign-key 6ED02751500A833A
 ```
-9. Sync repos `pacman -Sy`
+9. Sync repos `pacman -Syu`
 10. Prepare root partition on internal storage device:
     1. `parted /dev/nvme0n1`
     2. here is what mine looks like before (I removed the Windows recovery partition because i have it on another USB drive): 
