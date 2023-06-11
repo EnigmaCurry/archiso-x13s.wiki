@@ -41,16 +41,6 @@ pacman-key --lsign-key 6ED02751500A833A
 12. Bootstrap your mounted system
     1. `pacstrap -K /mnt base linux-x13s x13s-firmware grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
     2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
-11. Mount the new root partition, and install an ALARM rootfs
-    1. `mount /dev/nvme0n1p4 /mnt`
-    2. `pacman -S wget`
-    3. `cd /mnt`
-    4. `wget http://os.archlinuxarm.org/os/ArchLinuxARM-aarch64-latest.tar.gz`
-    5. `bsdtar -xpf ArchLinuxARM-aarch64-latest.tar.gz`
-    6. `rm ArchLinuxARM-aarch64-latest.tar.gz`
-    6.  remove boot dir; we are going to mount the EFI partition `rm -rf boot && mkdir boot`
-    7. `mount /dev/nvme0n1p1 /mnt/boot`
-    8. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
 12. Now we can hop into the chroot and start doing stuff.
     1. `arch-chroot /mnt`
     2. `pacman -Sy`
