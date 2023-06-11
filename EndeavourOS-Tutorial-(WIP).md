@@ -44,7 +44,8 @@ pacman-key --lsign-key 6ED02751500A833A
 12. Hop into the chroot and start doing stuff.
     1. `arch-chroot /mnt`
     2. `vim /etc/default/grub` Here we use vim to modify the hosts file:
-        1. Edit `GRUB_DISTRIBUTOR="Arch"` -> `GRUB_DISTRIBUTOR="EndeavourOS"
+        1. Edit `GRUB_DISTRIBUTOR="EndeavourOS"`
+        2. Edit `GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 efi=noruntime pd_ignore_unused clk_ignore_unused"`
 
 
 
