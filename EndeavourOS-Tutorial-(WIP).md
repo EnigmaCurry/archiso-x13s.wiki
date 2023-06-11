@@ -34,6 +34,12 @@ pacman-key --lsign-key 6ED02751500A833A
         2. `mkpart "root partition" ext4 125GB 100%`
         3. `quit`
         4. Create filesystem: `mkfs.ext4 /dev/nvme0n1p4`
+11. Mount the new root partition and EFI partition
+    1. `mkdir -p /mnt/boot`
+    2. `mount /dev/nvme0n1p4 /mnt`
+    3. `mount /dev/nvme0n1p1 /mnt/boot`
+
+
 11. Mount the new root partition, and install an ALARM rootfs
     1. `mount /dev/nvme0n1p4 /mnt`
     2. `pacman -S wget`
