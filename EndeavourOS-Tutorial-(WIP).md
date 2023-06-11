@@ -53,30 +53,12 @@ pacman-key --lsign-key 6ED02751500A833A
         3. Add `GRUB_EARLY_INITRD_LINUX_CUSTOM="initramfs-linux.img"`
         4. For dual boot, uncomment `GRUB_DISABLE_OS_PROBER=false`
     4. Generate grub config file `grub-mkconfig -o /boot/grub/grub.cfg`
-
-
-
-12. Now we can hop into the chroot and start doing stuff.
-    1. `arch-chroot /mnt`
-    2. `pacman -Sy`
-    3. `pacman-key --init`
-    4. `pacman-key --populate archlinuxarm`
-    5. `pacman -Rs linux-aarch64`
-    6. Repeat steps in step 8 to trust my gpg key
-    7. `pacman -Syu`
-    8. `pacman -Syu base linux-x13s x13s-firmware grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
-    9. `dbus-uuidgen > /etc/machine-id` Fix for missing machine-id
-    10. `genfstab / >> /etc/fstab` Check your fstab after issuing this command to make sure there aren’t other partitions
-    11. `ln -sf /usr/share/zoneinfo/America/Chicago /etc/localtime` This is if you’re located in America with Chicago's timezone
-    12. `vim /etc/locale.gen` Select your locales
-    13. `locale-gen`
-    14. `echo "LANG=en_US.UTF-8" >> /etc/locale.conf` assuming you want this locale
-    15. `echo “endeavouros” >> /etc/hostname`
-    16. `vim /etc/hosts` Here we use vim to modify the hosts file, adding to end of file:
-        ```
-        127.0.0.1 localhost
-        ::1 localhost
-        ```
+       Output should look like:
+       ```
+       Generating grub configuration file ...
+       Found linux image: /boot/Image
+       Found initrd image: /boot/initramfs-linux.img
+       ```
 14. Now take out the USB stick and reboot into your root partition. login is user: `root` password: `root`
     1. `cd /opt`
     2.  Connect to internet `sudo systemctl enable --now NetworkManager` and `nmtui`
