@@ -61,7 +61,7 @@ pacman-key --lsign-key 6ED02751500A833A
        ```
 14. Now take out the USB stick and reboot into your root partition. login is user: `root` password: `root`
     1. `cd /opt`
-    2.  Connect to internet `sudo systemctl enable --now NetworkManager` and `nmtui`
+    2.  Connect to internet `sudo systemctl enable --now NetworkManager` and `nmtui` to choose your Wi-Fi connection
     3. `git clone https://github.com/endeavouros-arm/install-script.git`
     4. `cd install-script`
     5. `./endeavour-ARM-install-V2.X.sh`
