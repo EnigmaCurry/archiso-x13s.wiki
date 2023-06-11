@@ -76,15 +76,6 @@ pacman-key --lsign-key 6ED02751500A833A
         127.0.0.1 localhost
         ::1 localhost
         ```
-13. Install Bootloader (sd-boot) **NOTE: Don't use sd boot or the config below, I think there is a sd-boot regression right now. Use GRUB.**
-    1. Still inside the chroot, `bootctl install`
-    2. `vim /boot/loader/entries/endeavouros.conf` Here we use vim to modify the sd-boot entry
-    ```
-    title EndeavourOS
-    linux Image
-    initrd initramfs-linux.img
-    options efi=noruntime pd_ignore_unused clk_ignore_unused root=PARTUUID=<your-root-partuuid>
-    ```
 14. Now take out the USB stick and reboot into your root partition. login is user: `root` password: `root`
     1. `cd /opt`
     2.  Connect to internet `sudo systemctl enable --now NetworkManager` and `nmtui`
