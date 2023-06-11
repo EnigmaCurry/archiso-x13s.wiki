@@ -40,6 +40,7 @@ pacman-key --lsign-key 6ED02751500A833A
     3. `mount /dev/nvme0n1p1 /mnt/boot`
 12. Bootstrap your mounted system
     1. `pacstrap -K /mnt base linux-x13s x13s-firmware grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
+    2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
 11. Mount the new root partition, and install an ALARM rootfs
     1. `mount /dev/nvme0n1p4 /mnt`
     2. `pacman -S wget`
