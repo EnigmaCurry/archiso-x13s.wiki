@@ -47,6 +47,7 @@ pacman-key --lsign-key 6ED02751500A833A
         1. Edit `GRUB_DISTRIBUTOR="EndeavourOS"`
         2. Edit `GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 efi=noruntime pd_ignore_unused clk_ignore_unused"`
         3. Add `GRUB_EARLY_INITRD_LINUX_CUSTOM="/initramfs-linux.img"`
+        4. For dual boot, uncomment `GRUB_DISABLE_OS_PROBER=false`
 
 
 
