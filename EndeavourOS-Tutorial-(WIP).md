@@ -41,6 +41,7 @@ pacman-key --lsign-key 6ED02751500A833A
 12. Bootstrap your mounted system
     1. `pacstrap -K /mnt base linux-x13s x13s-firmware grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
     2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
+    3. `genfstab -U /mnt >> /mnt/etc/fstab`
 12. Hop into the chroot and start doing stuff.
     1. `arch-chroot /mnt`
     2. `vim /etc/default/grub` Here we use vim to modify the hosts file:
