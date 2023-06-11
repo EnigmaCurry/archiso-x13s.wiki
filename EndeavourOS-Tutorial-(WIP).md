@@ -44,7 +44,7 @@ pacman-key --lsign-key 6ED02751500A833A
     3. `genfstab -U /mnt >> /mnt/etc/fstab`
 12. Hop into the chroot and start doing stuff.
     1. `arch-chroot /mnt`
-    2. Give root user a password so we can login. I am choosing `root` so the credentials are `root`/`root`
+    2. Give root user a password so we can login using `passwd` command. I am choosing `root` so the credentials are `root`/`root`
     2. Install grub: `grub-install --target=arm64-efi --efi-directory=/boot --bootloader-id=GRUB`
     3. `vim /etc/default/grub` Here we use vim to modify the grub default config:
         1. Edit `GRUB_DISTRIBUTOR="EndeavourOS"`
