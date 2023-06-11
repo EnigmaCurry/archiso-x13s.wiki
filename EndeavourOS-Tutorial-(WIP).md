@@ -43,7 +43,8 @@ pacman-key --lsign-key 6ED02751500A833A
     2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
 12. Hop into the chroot and start doing stuff.
     1. `arch-chroot /mnt`
-    2. Configure grub. `vim /etc/default/grub`
+    2. `vim /etc/default/grub` Here we use vim to modify the hosts file:
+        1. Edit `GRUB_DISTRIBUTOR="Arch"` -> `GRUB_DISTRIBUTOR="EndeavourOS"
 
 
 
