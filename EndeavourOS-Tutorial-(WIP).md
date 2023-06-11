@@ -42,7 +42,7 @@ pacman-key --lsign-key 6ED02751500A833A
     1. `pacstrap -K /mnt base linux-x13s grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel archlinuxarm-keyring`
     2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
     3. `genfstab -U /mnt >> /mnt/etc/fstab`
-12. Hop into the chroot and start doing stuff.
+12. Hop into the chroot, trust my keys again, and install a bootloader
     1. `arch-chroot /mnt`
     2. Repeat steps in step 8 to trust my gpg key
     3. Give root user a password using `passwd` command. I am choosing `root` so the credentials are `root`/`root`
