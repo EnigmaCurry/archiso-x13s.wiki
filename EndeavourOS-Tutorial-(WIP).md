@@ -35,8 +35,8 @@ pacman-key --lsign-key 6ED02751500A833A
         3. `quit`
         4. Create filesystem: `mkfs.ext4 /dev/nvme0n1p4`
 11. Mount the new root partition and EFI partition
-    1. `mkdir -p /mnt/boot`
-    2. `mount /dev/nvme0n1p4 /mnt`
+    1. `mount /dev/nvme0n1p4 /mnt`
+    2. `mkdir -p /mnt/boot`
     3. `mount /dev/nvme0n1p1 /mnt/boot`
 12. Bootstrap your mounted system
     1. `pacstrap -K /mnt base linux-x13s x13s-firmware grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel`
