@@ -39,7 +39,7 @@ pacman-key --lsign-key 6ED02751500A833A
     2. `mkdir /mnt/boot`
     3. `mount /dev/nvme0n1p1 /mnt/boot`
 12. Bootstrap your mounted system
-    1. `pacstrap -K /mnt base linux-x13s grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel archlinuxarm-keyring`
+    1. `pacstrap -K /mnt base linux-x13s grub git vim arch-install-scripts efibootmgr networkmanager network-manager-applet dialog os-prober mtools dosfstools base-devel archlinuxarm-keyring iwd`
     2. `cp /etc/pacman.conf /mnt/etc/pacman.conf`
     3. `genfstab -U /mnt >> /mnt/etc/fstab`
 12. Hop into the chroot and start doing stuff.
