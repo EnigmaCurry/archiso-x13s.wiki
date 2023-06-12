@@ -1,6 +1,6 @@
 [EndeavourOS](https://endeavouros.com/) is a cool Arch-based distro.
 
-They support ARM64, too. So let's see if we can get their installer script running on an X13s. For now, IMO, the Windows is handy to keep around for firmware updates and webcam use. I want a to keep a small Windows partition and dual-boot EndeavourOS with systemd-boot.
+They support ARM64, too. So let's see if we can get their installer script running on an X13s. For now, IMO, the Windows is handy to keep around for firmware updates and webcam use. I want a to keep a small Windows partition and dual-boot EndeavourOS with grub.
 
 
 1. On another Linux box, download the [archiso installer](https://github.com/ironrobin/archiso-x13s/releases/tag/20230510).
