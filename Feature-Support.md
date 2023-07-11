@@ -84,3 +84,9 @@ There is some probe defer issue to get touch screen bound to i2c_hid_of driver. 
 
 ### GPU
 working as of kernel [6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/trunk/linux-x13s), just install [this patched mesa](https://github.com/ironrobin/x13s-alarm/tree/trunk/mesa-a690) and [the firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware) 
+
+### Full disk encryption
+These modules need to be added into `/etc/mkinitcpio.conf`
+
+`nvme phy_qcom_qmp_pcie pcie_qcom i2c_hid_of i2c_qcom_geni leds_qcom_lpg pwm_bl qrtr pmic_glink_altmode gpio_sbu_mux phy_qcom_qmp_combo	panel-edp msm phy_qcom_edp`
+
