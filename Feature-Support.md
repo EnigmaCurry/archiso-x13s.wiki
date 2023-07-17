@@ -67,12 +67,11 @@ To make it work, copy this file to `/etc/systemd/system/bluetooth.service.d/over
 ```
 [Service]
 ExecStartPre=-/sbin/rfkill block bluetooth
-ExecStartPre=/usr/bin/sleep 5
-ExecStartPre=/usr/bin/btmgmt public-addr "00:24:81:17:62:36"
+ExecStartPre=/bin/bash -c 'sleep 5 && yes | btmgmt public-addr 00:24:81:17:62:36'
 ExecStartPre=-/sbin/rfkill unblock bluetooth
 # Blank ExecStart line to clear the service file, overrides are additive.
 ExecStart=
-ExecStart=/usr/lib/bluetooth/bluetoothd --experimental
+ExecStart=/usr/lib/bluetooth/bluetoothd
 ```
 
 ### DP Alt Mode
