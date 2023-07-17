@@ -61,7 +61,7 @@ To get power management and battery working fully you need the following depende
 ### Bluetooth
 working as of [kernel 6.2.0-rc7](https://github.com/ironrobin/x13s-alarm/tree/trunk/linux-x13s), install [firmware](https://github.com/ironrobin/x13s-alarm/tree/trunk/x13s-firmware) and set an address with btmgmt. e.g., `sudo btmgmt public-addr F4:A8:0D:30:A3:47`
 
-To make it work, copy this file to `/etc/systemd/system/bluetooth.service.d/override.conf`
+To make it just work, copy this file to `/etc/systemd/system/bluetooth.service.d/override.conf`
 (It is courteous to use your own public-addr, put a random string of numbers to make it unique.)
 
 ```
